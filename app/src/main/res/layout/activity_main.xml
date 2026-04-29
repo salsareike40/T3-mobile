@@ -1,0 +1,139 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#0F172A"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Form Identitas Mahasiswa"
+            android:textColor="#FFFFFF"
+            android:background="#3B82F6"
+            android:padding="16dp"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Card -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="#F8FAFC"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Nama -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nama Lengkap"
+                android:textColor="#000000"/>
+
+            <EditText
+                android:id="@+id/etNama"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Masukkan nama..."
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:padding="10dp"/>
+
+            <!-- ERROR TEXT -->
+            <TextView
+                android:id="@+id/tvErrorNama"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠ Nama tidak boleh kosong"
+                android:textColor="#EF4444"
+                android:textSize="12sp"
+                android:visibility="gone"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Gender -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jenis Kelamin"
+                android:textColor="#000000"/>
+
+            <RadioGroup
+                android:id="@+id/rgGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="10dp">
+
+                <RadioButton
+                    android:id="@+id/rbLaki"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Laki-laki"
+                    android:textColor="#000000"/>
+
+                <RadioButton
+                    android:id="@+id/rbPerempuan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Perempuan"
+                    android:textColor="#000000"/>
+            </RadioGroup>
+
+            <!-- Hobi -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hobi"
+                android:textColor="#000000"/>
+
+            <CheckBox
+                android:id="@+id/cbMembaca"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Membaca"
+                android:textColor="#000000"/>
+
+            <CheckBox
+                android:id="@+id/cbCoding"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Coding"
+                android:textColor="#000000"/>
+
+            <CheckBox
+                android:id="@+id/cbOlahraga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Olahraga"
+                android:textColor="#000000"/>
+
+            <!-- Button -->
+            <Button
+                android:id="@+id/btnTampil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tampilkan"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#3B82F6"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/tvHasil"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hasil akan muncul di sini..."
+                android:background="#DBEAFE"
+                android:padding="12dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
